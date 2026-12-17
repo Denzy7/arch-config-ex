@@ -1,0 +1,3 @@
+function wes --wraps='nmcli connection modify Wired connection 1 ipv4.method shared && nmcli connection down Wired connection 1 && nmcli connection up Wired connection 1' --wraps='nmcli connection modify Wired\\ connection\\ 1 ipv4.method shared && nmcli connection down Wired\\ connection\\ 1 && nmcli connection up Wired\\ connection\\ 1' --description 'alias wes=nmcli connection modify Wired\\ connection\\ 1 ipv4.method shared && nmcli connection down Wired\\ connection\\ 1 && nmcli connection up Wired\\ connection\\ 1'
+    nmcli connection modify Wired\ connection\ 1 ipv4.method shared && nmcli connection down Wired\ connection\ 1 && nmcli connection up Wired\ connection\ 1 $argv
+end
