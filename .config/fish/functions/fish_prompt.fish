@@ -43,10 +43,12 @@ function fish_prompt --description 'Write out the prompt'
         set color_cwd $fish_color_cwd
         set suffix '$'
     end
-    # CUSTOM hostname
-    #set_color brred
-    #echo -n "$(hostname): "
-    #set_color normal
+
+    # PWD
+    set_color magenta
+    echo -n "rmx: "
+    set_color normal
+
 
     # PWD
     set_color $color_cwd
