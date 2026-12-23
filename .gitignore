@@ -11,6 +11,7 @@
 !.Xresources
 !.xinitrc
 !.xbindkeysrc
+!.tmux.conf
 
 !wsgidav.plain.yaml
 
