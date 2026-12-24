@@ -33,7 +33,7 @@ nnoremap <leader>Z :wqa<CR>
 nnoremap <leader>z :q<CR>
 nnoremap <C-c> :confirm qa!
 "close terminal w\ esc
-tnoremap <Esc> <C-\><C-n>
+tnoremap <C-q> <C-\><C-n>
 "black hole to avoid copying
 nnoremap <leader>d "_d
 vnoremap <leader>d "_d
