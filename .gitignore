@@ -25,6 +25,7 @@
 !.config/dunst/**
 !.config/fish/
 !.config/fish/**
+.config/fish/fish_variables
 !.config/htop/
 !.config/htop/htoprc
 !.config/Mangohud/
