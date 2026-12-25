@@ -17,6 +17,7 @@ set SD /storage/0000-0000
 set ANDROID_SDK ~/Android/Sdk
 set ANDROID_HOME $ANDROID_SDK
 set ANDROID_NDK $ANDROID_SDK/ndk/23.1.7779620
+export LS_COLORS="$LS_COLORS:ow=1;34:"
 
 # fish flatpak fix
 set -l xdg_data_home $XDG_DATA_HOME ~/.local/share
